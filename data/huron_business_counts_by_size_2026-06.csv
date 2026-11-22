@@ -1,0 +1,91 @@
+ref_period,source_table,csd_code,geography,employment_size,locations_with_employees
+2026-06,33-10-1176-01,3540005,"South Huron","Total, with employees",379
+2026-06,33-10-1176-01,3540005,"South Huron","1 to 4 employees",177
+2026-06,33-10-1176-01,3540005,"South Huron","5 to 9 employees",81
+2026-06,33-10-1176-01,3540005,"South Huron","10 to 19 employees",51
+2026-06,33-10-1176-01,3540005,"South Huron","20 to 49 employees",46
+2026-06,33-10-1176-01,3540005,"South Huron","50 to 99 employees",16
+2026-06,33-10-1176-01,3540005,"South Huron","100 to 199 employees",7
+2026-06,33-10-1176-01,3540005,"South Huron","200 to 499 employees",1
+2026-06,33-10-1176-01,3540005,"South Huron","500 plus employees",0
+2026-06,33-10-1176-01,3540010,"Bluewater","Total, with employees",283
+2026-06,33-10-1176-01,3540010,"Bluewater","1 to 4 employees",145
+2026-06,33-10-1176-01,3540010,"Bluewater","5 to 9 employees",50
+2026-06,33-10-1176-01,3540010,"Bluewater","10 to 19 employees",52
+2026-06,33-10-1176-01,3540010,"Bluewater","20 to 49 employees",23
+2026-06,33-10-1176-01,3540010,"Bluewater","50 to 99 employees",7
+2026-06,33-10-1176-01,3540010,"Bluewater","100 to 199 employees",6
+2026-06,33-10-1176-01,3540010,"Bluewater","200 to 499 employees",0
+2026-06,33-10-1176-01,3540010,"Bluewater","500 plus employees",0
+2026-06,33-10-1176-01,3540025,"Central Huron","Total, with employees",309
+2026-06,33-10-1176-01,3540025,"Central Huron","1 to 4 employees",157
+2026-06,33-10-1176-01,3540025,"Central Huron","5 to 9 employees",70
+2026-06,33-10-1176-01,3540025,"Central Huron","10 to 19 employees",46
+2026-06,33-10-1176-01,3540025,"Central Huron","20 to 49 employees",28
+2026-06,33-10-1176-01,3540025,"Central Huron","50 to 99 employees",5
+2026-06,33-10-1176-01,3540025,"Central Huron","100 to 199 employees",2
+2026-06,33-10-1176-01,3540025,"Central Huron","200 to 499 employees",1
+2026-06,33-10-1176-01,3540025,"Central Huron","500 plus employees",0
+2026-06,33-10-1176-01,3540028,"Goderich","Total, with employees",302
+2026-06,33-10-1176-01,3540028,"Goderich","1 to 4 employees",132
+2026-06,33-10-1176-01,3540028,"Goderich","5 to 9 employees",64
+2026-06,33-10-1176-01,3540028,"Goderich","10 to 19 employees",55
+2026-06,33-10-1176-01,3540028,"Goderich","20 to 49 employees",38
+2026-06,33-10-1176-01,3540028,"Goderich","50 to 99 employees",6
+2026-06,33-10-1176-01,3540028,"Goderich","100 to 199 employees",3
+2026-06,33-10-1176-01,3540028,"Goderich","200 to 499 employees",3
+2026-06,33-10-1176-01,3540028,"Goderich","500 plus employees",1
+2026-06,33-10-1176-01,3540040,"Huron East","Total, with employees",370
+2026-06,33-10-1176-01,3540040,"Huron East","1 to 4 employees",210
+2026-06,33-10-1176-01,3540040,"Huron East","5 to 9 employees",70
+2026-06,33-10-1176-01,3540040,"Huron East","10 to 19 employees",52
+2026-06,33-10-1176-01,3540040,"Huron East","20 to 49 employees",29
+2026-06,33-10-1176-01,3540040,"Huron East","50 to 99 employees",6
+2026-06,33-10-1176-01,3540040,"Huron East","100 to 199 employees",1
+2026-06,33-10-1176-01,3540040,"Huron East","200 to 499 employees",1
+2026-06,33-10-1176-01,3540040,"Huron East","500 plus employees",1
+2026-06,33-10-1176-01,3540046,"Howick","Total, with employees",122
+2026-06,33-10-1176-01,3540046,"Howick","1 to 4 employees",79
+2026-06,33-10-1176-01,3540046,"Howick","5 to 9 employees",24
+2026-06,33-10-1176-01,3540046,"Howick","10 to 19 employees",12
+2026-06,33-10-1176-01,3540046,"Howick","20 to 49 employees",5
+2026-06,33-10-1176-01,3540046,"Howick","50 to 99 employees",2
+2026-06,33-10-1176-01,3540046,"Howick","100 to 199 employees",0
+2026-06,33-10-1176-01,3540046,"Howick","200 to 499 employees",0
+2026-06,33-10-1176-01,3540046,"Howick","500 plus employees",0
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","Total, with employees",133
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","1 to 4 employees",81
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","5 to 9 employees",24
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","10 to 19 employees",11
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","20 to 49 employees",12
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","50 to 99 employees",3
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","100 to 199 employees",1
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","200 to 499 employees",1
+2026-06,33-10-1176-01,3540050,"Morris-Turnberry","500 plus employees",0
+2026-06,33-10-1176-01,3540055,"North Huron","Total, with employees",194
+2026-06,33-10-1176-01,3540055,"North Huron","1 to 4 employees",95
+2026-06,33-10-1176-01,3540055,"North Huron","5 to 9 employees",49
+2026-06,33-10-1176-01,3540055,"North Huron","10 to 19 employees",27
+2026-06,33-10-1176-01,3540055,"North Huron","20 to 49 employees",16
+2026-06,33-10-1176-01,3540055,"North Huron","50 to 99 employees",4
+2026-06,33-10-1176-01,3540055,"North Huron","100 to 199 employees",3
+2026-06,33-10-1176-01,3540055,"North Huron","200 to 499 employees",0
+2026-06,33-10-1176-01,3540055,"North Huron","500 plus employees",0
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","Total, with employees",144
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","1 to 4 employees",102
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","5 to 9 employees",24
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","10 to 19 employees",11
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","20 to 49 employees",6
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","50 to 99 employees",0
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","100 to 199 employees",1
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","200 to 499 employees",0
+2026-06,33-10-1176-01,3540063,"Ashfield-Colborne-Wawanosh","500 plus employees",0
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","Total, with employees",2236
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","1 to 4 employees",1178
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","5 to 9 employees",456
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","10 to 19 employees",317
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","20 to 49 employees",203
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","50 to 99 employees",49
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","100 to 199 employees",24
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","200 to 499 employees",7
+2026-06,33-10-1176-01,3540,"Huron County (sum of 9 CSDs)","500 plus employees",2

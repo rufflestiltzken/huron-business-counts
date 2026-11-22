@@ -1,0 +1,199 @@
+ref_period,source_table,geography,naics,industry,employment_size,locations_with_employees
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","Total, with employees",2236
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","1 to 4 employees",1178
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","5 to 9 employees",456
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","10 to 19 employees",317
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","20 to 49 employees",203
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","50 to 99 employees",49
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","100 to 199 employees",24
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","200 to 499 employees",7
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",1,"Total, all industries","500 plus employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","Total, with employees",72
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","1 to 4 employees",59
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","5 to 9 employees",6
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","10 to 19 employees",7
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","20 to 49 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","50 to 99 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",Unclassified,"Unclassified","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","Total, with employees",407
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","1 to 4 employees",275
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","5 to 9 employees",67
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","10 to 19 employees",48
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","20 to 49 employees",13
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","50 to 99 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","100 to 199 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",11,"Agriculture, forestry, fishing and hunting","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","Total, with employees",8
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","1 to 4 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","5 to 9 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","10 to 19 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","20 to 49 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","50 to 99 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",21,"Mining, quarrying, and oil and gas extraction","500 plus employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","Total, with employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","1 to 4 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","5 to 9 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","10 to 19 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","20 to 49 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","50 to 99 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",22,"Utilities","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","Total, with employees",330
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","1 to 4 employees",199
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","5 to 9 employees",81
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","10 to 19 employees",28
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","20 to 49 employees",18
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","50 to 99 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","100 to 199 employees",3
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","200 to 499 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",23,"Construction","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","Total, with employees",127
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","1 to 4 employees",31
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","5 to 9 employees",27
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","10 to 19 employees",27
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","20 to 49 employees",24
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","50 to 99 employees",14
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","100 to 199 employees",4
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",31-33,"Manufacturing","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","Total, with employees",97
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","1 to 4 employees",33
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","5 to 9 employees",21
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","10 to 19 employees",24
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","20 to 49 employees",17
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","50 to 99 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","100 to 199 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",41,"Wholesale trade","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","Total, with employees",272
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","1 to 4 employees",109
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","5 to 9 employees",64
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","10 to 19 employees",54
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","20 to 49 employees",36
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","50 to 99 employees",6
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","100 to 199 employees",3
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",44-45,"Retail trade","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","Total, with employees",72
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","1 to 4 employees",44
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","5 to 9 employees",12
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","10 to 19 employees",5
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","20 to 49 employees",7
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","50 to 99 employees",4
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",48-49,"Transportation and warehousing","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","Total, with employees",20
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","1 to 4 employees",8
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","5 to 9 employees",8
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","10 to 19 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","20 to 49 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","50 to 99 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",51,"Information and cultural industries","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","Total, with employees",63
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","1 to 4 employees",26
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","5 to 9 employees",9
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","10 to 19 employees",13
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","20 to 49 employees",11
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","50 to 99 employees",4
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",52,"Finance and insurance","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","Total, with employees",75
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","1 to 4 employees",62
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","5 to 9 employees",7
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","10 to 19 employees",5
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","20 to 49 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","50 to 99 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",53,"Real estate and rental and leasing","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","Total, with employees",120
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","1 to 4 employees",70
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","5 to 9 employees",23
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","10 to 19 employees",16
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","20 to 49 employees",9
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","50 to 99 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","100 to 199 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",54,"Professional, scientific and technical services","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","Total, with employees",7
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","1 to 4 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","5 to 9 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","10 to 19 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","20 to 49 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","50 to 99 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",55,"Management of companies and enterprises","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","Total, with employees",74
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","1 to 4 employees",44
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","5 to 9 employees",14
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","10 to 19 employees",11
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","20 to 49 employees",4
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","50 to 99 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",56,"Administrative and support, waste management and remediation services","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","Total, with employees",16
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","1 to 4 employees",9
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","5 to 9 employees",3
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","10 to 19 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","20 to 49 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","50 to 99 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",61,"Educational services","500 plus employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","Total, with employees",141
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","1 to 4 employees",51
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","5 to 9 employees",32
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","10 to 19 employees",32
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","20 to 49 employees",11
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","50 to 99 employees",5
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","100 to 199 employees",5
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","200 to 499 employees",5
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",62,"Health care and social assistance","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","Total, with employees",26
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","1 to 4 employees",7
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","5 to 9 employees",4
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","10 to 19 employees",4
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","20 to 49 employees",9
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","50 to 99 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",71,"Arts, entertainment and recreation","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","Total, with employees",105
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","1 to 4 employees",20
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","5 to 9 employees",26
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","10 to 19 employees",26
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","20 to 49 employees",28
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","50 to 99 employees",4
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","100 to 199 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",72,"Accommodation and food services","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","Total, with employees",188
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","1 to 4 employees",126
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","5 to 9 employees",47
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","10 to 19 employees",13
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","20 to 49 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","50 to 99 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","100 to 199 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","200 to 499 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",81,"Other services (except public administration)","500 plus employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","Total, with employees",14
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","1 to 4 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","5 to 9 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","10 to 19 employees",0
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","20 to 49 employees",6
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","50 to 99 employees",2
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","100 to 199 employees",4
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","200 to 499 employees",1
+2026-06,33-10-1176-01,"Huron County (sum of 9 CSDs)",91,"Public administration","500 plus employees",0
