@@ -1,7 +1,7 @@
 # Huron business counts (concept)
 
 A one-page Streamlit app showing business locations with employees in Huron County's nine
-municipalities, by employee size, with county-level sector detail.
+municipalities, by employee size and sector.
 
 Data: Statistics Canada, Table 33-10-1176-01, Canadian Business Counts, with employees,
 census subdivisions, June 2026 (Open Government Licence – Canada). Files in `data/`.

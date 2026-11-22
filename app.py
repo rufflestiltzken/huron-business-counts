@@ -37,7 +37,11 @@ st.set_page_config(page_title="Huron business counts", page_icon="📊", layout=
 @st.cache_data
 def load():
     size = pd.read_csv(DATA / "huron_business_counts_by_size_2026-06.csv", dtype={"csd_code": str})
-    sector = pd.read_csv(DATA / "huron_county_business_counts_by_sector_size_2026-06.csv", dtype={"naics": str})
+    county_sector = pd.read_csv(DATA / "huron_county_business_counts_by_sector_size_2026-06.csv", dtype={"naics": str})
+    csd_sector = pd.read_csv(
+        DATA / "huron_csd_business_counts_by_sector_size_2026-06.csv", dtype={"naics": str, "csd_code": str}
+    )
+    sector = pd.concat([county_sector, csd_sector], ignore_index=True)
     size["geography"] = size["geography"].replace({COUNTY: COUNTY_LABEL})
     sector["geography"] = sector["geography"].replace({COUNTY: COUNTY_LABEL})
     return size, sector
@@ -120,7 +124,7 @@ with left:
         )
     )
     labels = chart.mark_text(align="left", dx=3, color="gray").encode(text=alt.Text("Locations:Q", format=","))
-    st.altair_chart((chart + labels).properties(height=320), use_container_width=True)
+    st.altair_chart((chart + labels).properties(height=320), width="stretch")
 
 with right:
     st.subheader("Compare the nine municipalities")
@@ -148,21 +152,19 @@ with right:
         )
     )
     labels = chart.mark_text(align="left", dx=3, color="gray").encode(text=alt.Text("Locations:Q", format=","))
-    st.altair_chart((chart + labels).properties(height=320), use_container_width=True)
+    st.altair_chart((chart + labels).properties(height=320), width="stretch")
 
-# ---- Sectors (county) ----------------------------------------------------
-st.subheader("By sector: Huron County")
-st.caption(
-    "Sector detail is loaded for the county as a whole in this concept. "
-    "Statistics Canada publishes it for each municipality too; that's the next data step."
-)
+# ---- Sectors --------------------------------------------------------------
+st.subheader(f"By sector: {place}")
 band = st.select_slider(
     "Employee size",
     options=["All sizes"] + [SIZE_SHORT[s] for s in SIZE_ORDER],
     value="All sizes",
 )
 band_full = TOTAL if band == "All sizes" else next(s for s, v in SIZE_SHORT.items() if v == band)
-sec = sector[(sector["naics"] != "1") & (sector["employment_size"] == band_full)].copy()
+sec = sector[
+    (sector["geography"] == place) & (sector["naics"] != "1") & (sector["employment_size"] == band_full)
+].copy()
 sec["Sector"] = sec["industry"].str.replace(r"\s*\(except public administration\)", "", regex=True)
 sec = sec.rename(columns={"locations_with_employees": "Locations", "naics": "NAICS"})
 sec_total = sec["Locations"].sum()
@@ -177,7 +179,7 @@ chart = (
     )
 )
 labels = chart.mark_text(align="left", dx=3, color="gray").encode(text=alt.Text("Locations:Q", format=","))
-st.altair_chart((chart + labels).properties(height=560), use_container_width=True)
+st.altair_chart((chart + labels).properties(height=560), width="stretch")
 
 # ---- Data and notes ------------------------------------------------------
 with st.expander("See the data behind these charts"):
@@ -189,7 +191,7 @@ with st.expander("See the data behind these charts"):
     table.loc["Total"] = table.sum()
     table = table[[COUNTY_LABEL] + munis]
     table.index = [SIZE_SHORT.get(i, i) for i in table.index]
-    st.dataframe(table, use_container_width=True)
+    st.dataframe(table, width="stretch")
     st.download_button(
         "Download counts by size (CSV)",
         size.to_csv(index=False).encode(),
@@ -197,9 +199,10 @@ with st.expander("See the data behind these charts"):
         mime="text/csv",
     )
     st.download_button(
-        "Download county counts by sector and size (CSV)",
-        sector.to_csv(index=False).encode(),
-        file_name=f"huron_county_business_counts_by_sector_size_{period}.csv",
+        "Download counts by sector and size, county and municipalities (CSV)",
+        sector[["ref_period", "source_table", "csd_code", "geography", "naics", "industry", "employment_size",
+                "locations_with_employees"]].to_csv(index=False).encode(),
+        file_name=f"huron_business_counts_by_sector_size_{period}.csv",
         mime="text/csv",
     )
 

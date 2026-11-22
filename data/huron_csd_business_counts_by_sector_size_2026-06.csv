@@ -1,0 +1,1783 @@
+ref_period,source_table,csd_code,geography,naics,industry,employment_size,locations_with_employees
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries","Total, with employees",379
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries",1 to 4 employees,177
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries",5 to 9 employees,81
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries",10 to 19 employees,51
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries",20 to 49 employees,46
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries",50 to 99 employees,16
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries",100 to 199 employees,7
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries",200 to 499 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,1,"Total, all industries",500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,"Total, with employees",14
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,1 to 4 employees,13
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,5 to 9 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,10 to 19 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting","Total, with employees",44
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,26
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,10
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,3
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,3
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",1
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,"Total, with employees",0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,1 to 4 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,"Total, with employees",53
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,1 to 4 employees,30
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,5 to 9 employees,11
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,10 to 19 employees,7
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,20 to 49 employees,4
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,200 to 499 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,"Total, with employees",33
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,1 to 4 employees,7
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,5 to 9 employees,5
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,10 to 19 employees,5
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,20 to 49 employees,8
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,50 to 99 employees,7
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,100 to 199 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,"Total, with employees",12
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,1 to 4 employees,3
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,5 to 9 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,10 to 19 employees,5
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,20 to 49 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,"Total, with employees",40
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,1 to 4 employees,14
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,5 to 9 employees,10
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,10 to 19 employees,4
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,20 to 49 employees,9
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,50 to 99 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,100 to 199 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,"Total, with employees",18
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,1 to 4 employees,9
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,5 to 9 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,10 to 19 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,20 to 49 employees,3
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,50 to 99 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,"Total, with employees",3
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,1 to 4 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,5 to 9 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,10 to 19 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,20 to 49 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,"Total, with employees",16
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,1 to 4 employees,7
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,5 to 9 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,10 to 19 employees,4
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,20 to 49 employees,3
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,50 to 99 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,"Total, with employees",13
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,1 to 4 employees,10
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,5 to 9 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services","Total, with employees",27
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services",1 to 4 employees,14
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services",5 to 9 employees,4
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services",10 to 19 employees,6
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services",20 to 49 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services",50 to 99 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services",100 to 199 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,"Total, with employees",2
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,1 to 4 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,5 to 9 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,20 to 49 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services","Total, with employees",20
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services",1 to 4 employees,12
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services",5 to 9 employees,4
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services",10 to 19 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services",20 to 49 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services",50 to 99 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,"Total, with employees",2
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,5 to 9 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,10 to 19 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,61,Educational services,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,"Total, with employees",26
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,1 to 4 employees,5
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,5 to 9 employees,8
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,10 to 19 employees,10
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,20 to 49 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,50 to 99 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,100 to 199 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation","Total, with employees",5
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation",1 to 4 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation",5 to 9 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation",10 to 19 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation",20 to 49 employees,3
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation",50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,"Total, with employees",19
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,1 to 4 employees,5
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,5 to 9 employees,6
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,10 to 19 employees,2
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,20 to 49 employees,5
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,50 to 99 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),"Total, with employees",29
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),1 to 4 employees,17
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),5 to 9 employees,12
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),10 to 19 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),20 to 49 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,"Total, with employees",2
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,5 to 9 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,20 to 49 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,50 to 99 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,100 to 199 employees,1
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,200 to 499 employees,0
+2026-06,33-10-1176-01,3540005,South Huron,91,Public administration,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries","Total, with employees",283
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries",1 to 4 employees,145
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries",5 to 9 employees,50
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries",10 to 19 employees,52
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries",20 to 49 employees,23
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries",50 to 99 employees,7
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries",100 to 199 employees,6
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries",200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,1,"Total, all industries",500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,"Total, with employees",13
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,1 to 4 employees,9
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,5 to 9 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,10 to 19 employees,3
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting","Total, with employees",55
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,33
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,10
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,8
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,3
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",3
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,"Total, with employees",0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,1 to 4 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,"Total, with employees",50
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,1 to 4 employees,32
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,5 to 9 employees,12
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,10 to 19 employees,3
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,20 to 49 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,100 to 199 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,"Total, with employees",13
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,1 to 4 employees,3
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,5 to 9 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,10 to 19 employees,5
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,20 to 49 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,50 to 99 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,100 to 199 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,"Total, with employees",15
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,1 to 4 employees,5
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,5 to 9 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,10 to 19 employees,5
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,20 to 49 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,50 to 99 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,100 to 199 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,"Total, with employees",34
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,1 to 4 employees,11
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,5 to 9 employees,10
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,10 to 19 employees,9
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,20 to 49 employees,4
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,"Total, with employees",8
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,1 to 4 employees,6
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,5 to 9 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,20 to 49 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,"Total, with employees",2
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,1 to 4 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,5 to 9 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,20 to 49 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,"Total, with employees",4
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,1 to 4 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,5 to 9 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,50 to 99 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,"Total, with employees",7
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,1 to 4 employees,6
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services","Total, with employees",19
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services",1 to 4 employees,14
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services",5 to 9 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services",10 to 19 employees,3
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,"Total, with employees",1
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,1 to 4 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,5 to 9 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,50 to 99 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services","Total, with employees",9
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services",1 to 4 employees,4
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services",5 to 9 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services",10 to 19 employees,3
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,"Total, with employees",3
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,5 to 9 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,20 to 49 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,61,Educational services,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,"Total, with employees",12
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,1 to 4 employees,5
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,5 to 9 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,10 to 19 employees,4
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,100 to 199 employees,2
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation","Total, with employees",2
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation",1 to 4 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation",5 to 9 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation",10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation",20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation",50 to 99 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,"Total, with employees",18
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,5 to 9 employees,3
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,10 to 19 employees,7
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,20 to 49 employees,7
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),"Total, with employees",14
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),1 to 4 employees,10
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),5 to 9 employees,3
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),10 to 19 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,"Total, with employees",1
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,5 to 9 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,20 to 49 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,50 to 99 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,100 to 199 employees,1
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,200 to 499 employees,0
+2026-06,33-10-1176-01,3540010,Bluewater,91,Public administration,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries","Total, with employees",309
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries",1 to 4 employees,157
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries",5 to 9 employees,70
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries",10 to 19 employees,46
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries",20 to 49 employees,28
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries",50 to 99 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries",100 to 199 employees,2
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries",200 to 499 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,1,"Total, all industries",500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,"Total, with employees",8
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,1 to 4 employees,7
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,5 to 9 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,10 to 19 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting","Total, with employees",62
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,45
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,8
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,8
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,"Total, with employees",0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,1 to 4 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,"Total, with employees",50
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,1 to 4 employees,30
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,5 to 9 employees,12
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,10 to 19 employees,4
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,20 to 49 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,100 to 199 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,"Total, with employees",14
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,1 to 4 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,5 to 9 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,10 to 19 employees,2
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,20 to 49 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,50 to 99 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,"Total, with employees",15
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,1 to 4 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,5 to 9 employees,4
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,10 to 19 employees,4
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,20 to 49 employees,2
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,"Total, with employees",38
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,1 to 4 employees,13
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,5 to 9 employees,9
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,10 to 19 employees,11
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,20 to 49 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,50 to 99 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,100 to 199 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,"Total, with employees",5
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,1 to 4 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,"Total, with employees",2
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,1 to 4 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,5 to 9 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,10 to 19 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,"Total, with employees",2
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,1 to 4 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,5 to 9 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,10 to 19 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,"Total, with employees",8
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,1 to 4 employees,6
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,5 to 9 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services","Total, with employees",11
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services",1 to 4 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services",5 to 9 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services",10 to 19 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,"Total, with employees",0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,1 to 4 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,5 to 9 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services","Total, with employees",13
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services",1 to 4 employees,7
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services",5 to 9 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services",10 to 19 employees,2
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services",20 to 49 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,"Total, with employees",5
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,1 to 4 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,5 to 9 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,20 to 49 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,61,Educational services,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,"Total, with employees",21
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,1 to 4 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,5 to 9 employees,6
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,10 to 19 employees,4
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,20 to 49 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,200 to 499 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation","Total, with employees",7
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation",1 to 4 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation",5 to 9 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation",10 to 19 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation",20 to 49 employees,4
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation",50 to 99 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,"Total, with employees",15
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,5 to 9 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,10 to 19 employees,3
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,20 to 49 employees,5
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,50 to 99 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),"Total, with employees",31
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),1 to 4 employees,20
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),5 to 9 employees,10
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),10 to 19 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,"Total, with employees",2
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,5 to 9 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,20 to 49 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,50 to 99 employees,1
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,100 to 199 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,200 to 499 employees,0
+2026-06,33-10-1176-01,3540025,Central Huron,91,Public administration,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries","Total, with employees",302
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries",1 to 4 employees,132
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries",5 to 9 employees,64
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries",10 to 19 employees,55
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries",20 to 49 employees,38
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries",50 to 99 employees,6
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries",100 to 199 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries",200 to 499 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,1,"Total, all industries",500 plus employees,1
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,"Total, with employees",9
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,1 to 4 employees,7
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,5 to 9 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting","Total, with employees",3
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",2
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,1
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,"Total, with employees",1
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,1 to 4 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,50 to 99 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,"Total, with employees",22
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,1 to 4 employees,12
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,5 to 9 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,10 to 19 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,20 to 49 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,"Total, with employees",13
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,1 to 4 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,5 to 9 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,10 to 19 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,20 to 49 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,100 to 199 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,"Total, with employees",8
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,1 to 4 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,5 to 9 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,10 to 19 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,20 to 49 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,"Total, with employees",60
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,1 to 4 employees,19
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,5 to 9 employees,14
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,10 to 19 employees,15
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,20 to 49 employees,11
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,100 to 199 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,"Total, with employees",9
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,1 to 4 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,5 to 9 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,20 to 49 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,"Total, with employees",5
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,1 to 4 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,5 to 9 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,"Total, with employees",17
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,1 to 4 employees,6
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,5 to 9 employees,3
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,10 to 19 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,20 to 49 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,50 to 99 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,"Total, with employees",17
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,1 to 4 employees,15
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,5 to 9 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services","Total, with employees",24
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services",1 to 4 employees,10
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services",5 to 9 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services",10 to 19 employees,4
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services",20 to 49 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,"Total, with employees",3
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,1 to 4 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,5 to 9 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services","Total, with employees",5
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services",1 to 4 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services",5 to 9 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services",10 to 19 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,"Total, with employees",1
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,5 to 9 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,61,Educational services,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,"Total, with employees",37
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,1 to 4 employees,17
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,5 to 9 employees,8
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,10 to 19 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,20 to 49 employees,4
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,50 to 99 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,200 to 499 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation","Total, with employees",5
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation",1 to 4 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation",5 to 9 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation",10 to 19 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation",20 to 49 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation",50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,"Total, with employees",23
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,1 to 4 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,5 to 9 employees,5
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,10 to 19 employees,7
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,20 to 49 employees,4
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,50 to 99 employees,2
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),"Total, with employees",35
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),1 to 4 employees,20
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),5 to 9 employees,6
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),10 to 19 employees,8
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),20 to 49 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,"Total, with employees",3
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,5 to 9 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,20 to 49 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,50 to 99 employees,0
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,100 to 199 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,200 to 499 employees,1
+2026-06,33-10-1176-01,3540028,Goderich,91,Public administration,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries","Total, with employees",370
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries",1 to 4 employees,210
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries",5 to 9 employees,70
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries",10 to 19 employees,52
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries",20 to 49 employees,29
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries",50 to 99 employees,6
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries",100 to 199 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries",200 to 499 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,1,"Total, all industries",500 plus employees,1
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,"Total, with employees",12
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,1 to 4 employees,10
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,5 to 9 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,10 to 19 employees,2
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting","Total, with employees",107
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,71
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,16
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,16
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,3
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,"Total, with employees",0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,1 to 4 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,"Total, with employees",63
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,1 to 4 employees,38
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,5 to 9 employees,14
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,10 to 19 employees,7
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,20 to 49 employees,4
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,"Total, with employees",24
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,1 to 4 employees,5
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,5 to 9 employees,7
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,10 to 19 employees,5
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,20 to 49 employees,4
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,50 to 99 employees,3
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,"Total, with employees",14
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,1 to 4 employees,3
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,5 to 9 employees,3
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,10 to 19 employees,4
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,20 to 49 employees,4
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,"Total, with employees",26
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,1 to 4 employees,16
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,5 to 9 employees,5
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,10 to 19 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,20 to 49 employees,3
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,50 to 99 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,"Total, with employees",12
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,1 to 4 employees,7
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,5 to 9 employees,4
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,"Total, with employees",3
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,1 to 4 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,5 to 9 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,10 to 19 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,20 to 49 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,"Total, with employees",12
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,1 to 4 employees,5
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,5 to 9 employees,3
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,10 to 19 employees,2
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,20 to 49 employees,2
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,"Total, with employees",9
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,1 to 4 employees,7
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,20 to 49 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services","Total, with employees",14
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services",1 to 4 employees,9
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services",5 to 9 employees,4
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services",10 to 19 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services",20 to 49 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,"Total, with employees",0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,1 to 4 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,5 to 9 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,20 to 49 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services","Total, with employees",13
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services",1 to 4 employees,8
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services",5 to 9 employees,2
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services",10 to 19 employees,2
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services",20 to 49 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,"Total, with employees",2
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,5 to 9 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,61,Educational services,500 plus employees,1
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,"Total, with employees",18
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,1 to 4 employees,6
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,5 to 9 employees,4
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,10 to 19 employees,5
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,20 to 49 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,100 to 199 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,200 to 499 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation","Total, with employees",4
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation",1 to 4 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation",5 to 9 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation",10 to 19 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation",20 to 49 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation",50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,"Total, with employees",8
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,5 to 9 employees,2
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,10 to 19 employees,2
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,20 to 49 employees,3
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),"Total, with employees",28
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),1 to 4 employees,21
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),5 to 9 employees,5
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),10 to 19 employees,2
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),20 to 49 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,"Total, with employees",1
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,5 to 9 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,20 to 49 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,50 to 99 employees,1
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,100 to 199 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,200 to 499 employees,0
+2026-06,33-10-1176-01,3540040,Huron East,91,Public administration,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries","Total, with employees",122
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries",1 to 4 employees,79
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries",5 to 9 employees,24
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries",10 to 19 employees,12
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries",20 to 49 employees,5
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries",50 to 99 employees,2
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries",100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries",200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,1,"Total, all industries",500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,"Total, with employees",4
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,1 to 4 employees,2
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,5 to 9 employees,1
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,10 to 19 employees,1
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting","Total, with employees",37
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,21
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,11
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,5
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",1
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,0
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,1
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,"Total, with employees",1
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,1 to 4 employees,1
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,"Total, with employees",22
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,1 to 4 employees,15
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,5 to 9 employees,7
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,"Total, with employees",7
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,1 to 4 employees,3
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,10 to 19 employees,2
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,20 to 49 employees,2
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,"Total, with employees",8
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,1 to 4 employees,5
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,5 to 9 employees,1
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,10 to 19 employees,1
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,20 to 49 employees,1
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,"Total, with employees",9
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,1 to 4 employees,6
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,5 to 9 employees,1
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,10 to 19 employees,1
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,50 to 99 employees,1
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,"Total, with employees",5
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,1 to 4 employees,4
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,5 to 9 employees,1
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,"Total, with employees",0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,1 to 4 employees,0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,"Total, with employees",2
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,1 to 4 employees,2
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,"Total, with employees",5
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,1 to 4 employees,5
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services","Total, with employees",5
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services",1 to 4 employees,4
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services",5 to 9 employees,1
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services",10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,"Total, with employees",0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,1 to 4 employees,0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services","Total, with employees",2
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services",1 to 4 employees,2
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services",5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services",10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,"Total, with employees",1
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,61,Educational services,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,"Total, with employees",2
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,1 to 4 employees,1
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,50 to 99 employees,1
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation","Total, with employees",0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation",1 to 4 employees,0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation",5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation",10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation",20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation",50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,"Total, with employees",2
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,10 to 19 employees,1
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),"Total, with employees",7
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),1 to 4 employees,6
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),5 to 9 employees,1
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),20 to 49 employees,0
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,"Total, with employees",2
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,5 to 9 employees,0
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,20 to 49 employees,2
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,50 to 99 employees,0
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,100 to 199 employees,0
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,200 to 499 employees,0
+2026-06,33-10-1176-01,3540046,Howick,91,Public administration,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries","Total, with employees",133
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries",1 to 4 employees,81
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries",5 to 9 employees,24
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries",10 to 19 employees,11
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries",20 to 49 employees,12
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries",50 to 99 employees,3
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries",100 to 199 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries",200 to 499 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,1,"Total, all industries",500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,"Total, with employees",4
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,1 to 4 employees,4
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting","Total, with employees",43
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,32
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,4
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,4
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,3
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,"Total, with employees",0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,1 to 4 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,"Total, with employees",27
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,1 to 4 employees,14
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,5 to 9 employees,9
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,10 to 19 employees,3
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,100 to 199 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,"Total, with employees",9
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,1 to 4 employees,3
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,5 to 9 employees,2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,10 to 19 employees,2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,20 to 49 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,50 to 99 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,"Total, with employees",4
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,1 to 4 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,5 to 9 employees,2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,20 to 49 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,"Total, with employees",16
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,1 to 4 employees,9
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,5 to 9 employees,3
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,10 to 19 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,20 to 49 employees,3
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,"Total, with employees",5
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,1 to 4 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,5 to 9 employees,2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,50 to 99 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,"Total, with employees",0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,1 to 4 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,"Total, with employees",1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,1 to 4 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,20 to 49 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,"Total, with employees",2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,1 to 4 employees,2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services","Total, with employees",1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services",1 to 4 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services",5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services",10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,"Total, with employees",0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,1 to 4 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services","Total, with employees",2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services",1 to 4 employees,2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services",5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services",10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,"Total, with employees",0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,1 to 4 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,61,Educational services,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,"Total, with employees",4
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,1 to 4 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,5 to 9 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,50 to 99 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,200 to 499 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation","Total, with employees",0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation",1 to 4 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation",5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation",10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation",20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation",50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,"Total, with employees",2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,1 to 4 employees,2
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),"Total, with employees",11
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),1 to 4 employees,9
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),5 to 9 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),20 to 49 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,"Total, with employees",1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,5 to 9 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,20 to 49 employees,1
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,50 to 99 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,100 to 199 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,200 to 499 employees,0
+2026-06,33-10-1176-01,3540050,Morris-Turnberry,91,Public administration,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries","Total, with employees",194
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries",1 to 4 employees,95
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries",5 to 9 employees,49
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries",10 to 19 employees,27
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries",20 to 49 employees,16
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries",50 to 99 employees,4
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries",100 to 199 employees,3
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries",200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,1,"Total, all industries",500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,"Total, with employees",5
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,1 to 4 employees,4
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,5 to 9 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,10 to 19 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting","Total, with employees",21
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,12
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,6
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,3
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,"Total, with employees",0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,1 to 4 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,"Total, with employees",18
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,1 to 4 employees,9
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,5 to 9 employees,6
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,10 to 19 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,20 to 49 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,"Total, with employees",9
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,1 to 4 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,5 to 9 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,20 to 49 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,50 to 99 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,100 to 199 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,"Total, with employees",7
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,1 to 4 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,5 to 9 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,10 to 19 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,20 to 49 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,"Total, with employees",41
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,1 to 4 employees,19
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,5 to 9 employees,8
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,10 to 19 employees,10
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,20 to 49 employees,3
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,50 to 99 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,"Total, with employees",4
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,1 to 4 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,50 to 99 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,"Total, with employees",5
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,1 to 4 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,5 to 9 employees,4
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,"Total, with employees",8
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,1 to 4 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,5 to 9 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,10 to 19 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,20 to 49 employees,3
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,"Total, with employees",8
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,1 to 4 employees,5
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,5 to 9 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,10 to 19 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services","Total, with employees",14
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services",1 to 4 employees,8
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services",5 to 9 employees,4
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services",10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services",20 to 49 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,"Total, with employees",1
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,1 to 4 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,5 to 9 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,20 to 49 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services","Total, with employees",5
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services",1 to 4 employees,4
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services",5 to 9 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services",10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,"Total, with employees",2
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,5 to 9 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,61,Educational services,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,"Total, with employees",12
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,1 to 4 employees,5
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,5 to 9 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,10 to 19 employees,3
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,50 to 99 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,100 to 199 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation","Total, with employees",1
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation",1 to 4 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation",5 to 9 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation",10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation",20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation",50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,"Total, with employees",8
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,1 to 4 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,5 to 9 employees,3
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,10 to 19 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,20 to 49 employees,2
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),"Total, with employees",24
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),1 to 4 employees,17
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),5 to 9 employees,6
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),10 to 19 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,"Total, with employees",1
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,5 to 9 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,20 to 49 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,50 to 99 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,100 to 199 employees,1
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,200 to 499 employees,0
+2026-06,33-10-1176-01,3540055,North Huron,91,Public administration,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries","Total, with employees",144
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries",1 to 4 employees,102
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries",5 to 9 employees,24
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries",10 to 19 employees,11
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries",20 to 49 employees,6
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries",50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries",100 to 199 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries",200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,1,"Total, all industries",500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,"Total, with employees",3
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,1 to 4 employees,3
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,Unclassified,Unclassified,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting","Total, with employees",35
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,32
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,11,"Agriculture, forestry, fishing and hunting",500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,"Total, with employees",0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,1 to 4 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,22,Utilities,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,"Total, with employees",25
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,1 to 4 employees,19
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,5 to 9 employees,5
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,10 to 19 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,23,Construction,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,"Total, with employees",5
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,1 to 4 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,10 to 19 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,20 to 49 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,31-33,Manufacturing,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,"Total, with employees",14
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,1 to 4 employees,8
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,5 to 9 employees,4
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,10 to 19 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,20 to 49 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,41,Wholesale trade,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,"Total, with employees",8
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,1 to 4 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,5 to 9 employees,4
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,10 to 19 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,44-45,Retail trade,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,"Total, with employees",6
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,1 to 4 employees,5
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,5 to 9 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,48-49,Transportation and warehousing,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,"Total, with employees",0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,1 to 4 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,51,Information and cultural industries,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,"Total, with employees",1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,1 to 4 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,52,Finance and insurance,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,"Total, with employees",6
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,1 to 4 employees,6
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,53,Real estate and rental and leasing,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services","Total, with employees",5
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services",1 to 4 employees,5
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services",5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services",10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,54,"Professional, scientific and technical services",500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,"Total, with employees",0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,1 to 4 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,55,Management of companies and enterprises,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services","Total, with employees",5
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services",1 to 4 employees,3
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services",5 to 9 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services",10 to 19 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services",20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services",50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services",100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services",200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,56,"Administrative and support, waste management and remediation services",500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,"Total, with employees",0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,1 to 4 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,61,Educational services,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,"Total, with employees",9
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,1 to 4 employees,6
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,5 to 9 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,10 to 19 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,62,Health care and social assistance,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation","Total, with employees",2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation",1 to 4 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation",5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation",10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation",20 to 49 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation",50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation",100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation",200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,71,"Arts, entertainment and recreation",500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,"Total, with employees",10
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,1 to 4 employees,3
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,5 to 9 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,10 to 19 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,20 to 49 employees,2
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,100 to 199 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,72,Accommodation and food services,500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),"Total, with employees",9
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),1 to 4 employees,6
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),5 to 9 employees,3
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),20 to 49 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,81,Other services (except public administration),500 plus employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,"Total, with employees",1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,1 to 4 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,5 to 9 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,10 to 19 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,20 to 49 employees,1
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,50 to 99 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,100 to 199 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,200 to 499 employees,0
+2026-06,33-10-1176-01,3540063,Ashfield-Colborne-Wawanosh,91,Public administration,500 plus employees,0
