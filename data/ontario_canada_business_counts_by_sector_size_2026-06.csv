@@ -1,0 +1,397 @@
+ref_period,source_table,geography,naics,industry,employment_size,locations_with_employees
+2026-06,33-10-1174-01,Canada,1,"Total, all industries","Total, with employees",1366418
+2026-06,33-10-1174-01,Canada,1,"Total, all industries",1 to 4 employees,773013
+2026-06,33-10-1174-01,Canada,1,"Total, all industries",5 to 9 employees,246534
+2026-06,33-10-1174-01,Canada,1,"Total, all industries",10 to 19 employees,167179
+2026-06,33-10-1174-01,Canada,1,"Total, all industries",20 to 49 employees,113321
+2026-06,33-10-1174-01,Canada,1,"Total, all industries",50 to 99 employees,38945
+2026-06,33-10-1174-01,Canada,1,"Total, all industries",100 to 199 employees,16085
+2026-06,33-10-1174-01,Canada,1,"Total, all industries",200 to 499 employees,7852
+2026-06,33-10-1174-01,Canada,1,"Total, all industries",500 plus employees,3489
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,"Total, with employees",105442
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,1 to 4 employees,86154
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,5 to 9 employees,11137
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,10 to 19 employees,5201
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,20 to 49 employees,2378
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,50 to 99 employees,474
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,100 to 199 employees,76
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,200 to 499 employees,18
+2026-06,33-10-1174-01,Canada,Unclassified,Unclassified,500 plus employees,4
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting","Total, with employees",47308
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,32383
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,8301
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,3639
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,2036
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,618
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,232
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,85
+2026-06,33-10-1174-01,Canada,11,"Agriculture, forestry, fishing and hunting",500 plus employees,14
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",7050
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,3902
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,929
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,778
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,703
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,356
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,155
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,131
+2026-06,33-10-1174-01,Canada,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,96
+2026-06,33-10-1174-01,Canada,22,Utilities,"Total, with employees",1395
+2026-06,33-10-1174-01,Canada,22,Utilities,1 to 4 employees,513
+2026-06,33-10-1174-01,Canada,22,Utilities,5 to 9 employees,233
+2026-06,33-10-1174-01,Canada,22,Utilities,10 to 19 employees,205
+2026-06,33-10-1174-01,Canada,22,Utilities,20 to 49 employees,174
+2026-06,33-10-1174-01,Canada,22,Utilities,50 to 99 employees,132
+2026-06,33-10-1174-01,Canada,22,Utilities,100 to 199 employees,50
+2026-06,33-10-1174-01,Canada,22,Utilities,200 to 499 employees,44
+2026-06,33-10-1174-01,Canada,22,Utilities,500 plus employees,44
+2026-06,33-10-1174-01,Canada,23,Construction,"Total, with employees",159672
+2026-06,33-10-1174-01,Canada,23,Construction,1 to 4 employees,98704
+2026-06,33-10-1174-01,Canada,23,Construction,5 to 9 employees,30622
+2026-06,33-10-1174-01,Canada,23,Construction,10 to 19 employees,15904
+2026-06,33-10-1174-01,Canada,23,Construction,20 to 49 employees,9562
+2026-06,33-10-1174-01,Canada,23,Construction,50 to 99 employees,3128
+2026-06,33-10-1174-01,Canada,23,Construction,100 to 199 employees,1202
+2026-06,33-10-1174-01,Canada,23,Construction,200 to 499 employees,457
+2026-06,33-10-1174-01,Canada,23,Construction,500 plus employees,93
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,"Total, with employees",51189
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,1 to 4 employees,17369
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,5 to 9 employees,10489
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,10 to 19 employees,8516
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,20 to 49 employees,7831
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,50 to 99 employees,3606
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,100 to 199 employees,1921
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,200 to 499 employees,1132
+2026-06,33-10-1174-01,Canada,31-33,Manufacturing,500 plus employees,325
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,"Total, with employees",52635
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,1 to 4 employees,20930
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,5 to 9 employees,12038
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,10 to 19 employees,9319
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,20 to 49 employees,6955
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,50 to 99 employees,2215
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,100 to 199 employees,763
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,200 to 499 employees,319
+2026-06,33-10-1174-01,Canada,41,Wholesale trade,500 plus employees,96
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,"Total, with employees",141999
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,1 to 4 employees,50399
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,5 to 9 employees,38638
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,10 to 19 employees,27736
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,20 to 49 employees,15921
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,50 to 99 employees,6204
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,100 to 199 employees,2298
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,200 to 499 employees,732
+2026-06,33-10-1174-01,Canada,44-45,Retail trade,500 plus employees,71
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,"Total, with employees",73823
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,1 to 4 employees,54082
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,5 to 9 employees,7334
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,10 to 19 employees,5191
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,20 to 49 employees,4191
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,50 to 99 employees,1676
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,100 to 199 employees,804
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,200 to 499 employees,346
+2026-06,33-10-1174-01,Canada,48-49,Transportation and warehousing,500 plus employees,199
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,"Total, with employees",18831
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,1 to 4 employees,10103
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,5 to 9 employees,3710
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,10 to 19 employees,2143
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,20 to 49 employees,1584
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,50 to 99 employees,685
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,100 to 199 employees,321
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,200 to 499 employees,203
+2026-06,33-10-1174-01,Canada,51,Information and cultural industries,500 plus employees,82
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,"Total, with employees",40340
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,1 to 4 employees,20183
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,5 to 9 employees,6661
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,10 to 19 employees,6080
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,20 to 49 employees,5059
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,50 to 99 employees,1505
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,100 to 199 employees,439
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,200 to 499 employees,278
+2026-06,33-10-1174-01,Canada,52,Finance and insurance,500 plus employees,135
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,"Total, with employees",59523
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,1 to 4 employees,45662
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,5 to 9 employees,7023
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,10 to 19 employees,3755
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,20 to 49 employees,2166
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,50 to 99 employees,586
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,100 to 199 employees,222
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,200 to 499 employees,86
+2026-06,33-10-1174-01,Canada,53,Real estate and rental and leasing,500 plus employees,23
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services","Total, with employees",158435
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services",1 to 4 employees,116374
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services",5 to 9 employees,18360
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services",10 to 19 employees,11599
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services",20 to 49 employees,7661
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services",50 to 99 employees,2635
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services",100 to 199 employees,1084
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services",200 to 499 employees,523
+2026-06,33-10-1174-01,Canada,54,"Professional, scientific and technical services",500 plus employees,199
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,"Total, with employees",6219
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,1 to 4 employees,2177
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,5 to 9 employees,828
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,10 to 19 employees,722
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,20 to 49 employees,885
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,50 to 99 employees,602
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,100 to 199 employees,429
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,200 to 499 employees,303
+2026-06,33-10-1174-01,Canada,55,Management of companies and enterprises,500 plus employees,273
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services","Total, with employees",54493
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services",1 to 4 employees,28023
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services",5 to 9 employees,11758
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services",10 to 19 employees,6625
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services",20 to 49 employees,4550
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services",50 to 99 employees,1911
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services",100 to 199 employees,882
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services",200 to 499 employees,513
+2026-06,33-10-1174-01,Canada,56,"Administrative and support, waste management and remediation services",500 plus employees,231
+2026-06,33-10-1174-01,Canada,61,Educational services,"Total, with employees",15731
+2026-06,33-10-1174-01,Canada,61,Educational services,1 to 4 employees,6401
+2026-06,33-10-1174-01,Canada,61,Educational services,5 to 9 employees,3064
+2026-06,33-10-1174-01,Canada,61,Educational services,10 to 19 employees,2468
+2026-06,33-10-1174-01,Canada,61,Educational services,20 to 49 employees,1943
+2026-06,33-10-1174-01,Canada,61,Educational services,50 to 99 employees,749
+2026-06,33-10-1174-01,Canada,61,Educational services,100 to 199 employees,363
+2026-06,33-10-1174-01,Canada,61,Educational services,200 to 499 employees,271
+2026-06,33-10-1174-01,Canada,61,Educational services,500 plus employees,472
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,"Total, with employees",147500
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,1 to 4 employees,84596
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,5 to 9 employees,22409
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,10 to 19 employees,20101
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,20 to 49 employees,12532
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,50 to 99 employees,4035
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,100 to 199 employees,2180
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,200 to 499 employees,1165
+2026-06,33-10-1174-01,Canada,62,Health care and social assistance,500 plus employees,482
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation","Total, with employees",19184
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation",1 to 4 employees,8075
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation",5 to 9 employees,3707
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation",10 to 19 employees,2961
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation",20 to 49 employees,2731
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation",50 to 99 employees,1001
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation",100 to 199 employees,426
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation",200 to 499 employees,207
+2026-06,33-10-1174-01,Canada,71,"Arts, entertainment and recreation",500 plus employees,76
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,"Total, with employees",86897
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,1 to 4 employees,19818
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,5 to 9 employees,22854
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,10 to 19 employees,20469
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,20 to 49 employees,17791
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,50 to 99 employees,4648
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,100 to 199 employees,1012
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,200 to 499 employees,245
+2026-06,33-10-1174-01,Canada,72,Accommodation and food services,500 plus employees,60
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),"Total, with employees",110133
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),1 to 4 employees,65860
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),5 to 9 employees,25439
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),10 to 19 employees,11914
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),20 to 49 employees,5102
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),50 to 99 employees,1189
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),100 to 199 employees,439
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),200 to 499 employees,165
+2026-06,33-10-1174-01,Canada,81,Other services (except public administration),500 plus employees,25
+2026-06,33-10-1174-01,Canada,91,Public administration,"Total, with employees",8619
+2026-06,33-10-1174-01,Canada,91,Public administration,1 to 4 employees,1305
+2026-06,33-10-1174-01,Canada,91,Public administration,5 to 9 employees,1000
+2026-06,33-10-1174-01,Canada,91,Public administration,10 to 19 employees,1853
+2026-06,33-10-1174-01,Canada,91,Public administration,20 to 49 employees,1566
+2026-06,33-10-1174-01,Canada,91,Public administration,50 to 99 employees,990
+2026-06,33-10-1174-01,Canada,91,Public administration,100 to 199 employees,787
+2026-06,33-10-1174-01,Canada,91,Public administration,200 to 499 employees,629
+2026-06,33-10-1174-01,Canada,91,Public administration,500 plus employees,489
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries","Total, with employees",511212
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries",1 to 4 employees,301534
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries",5 to 9 employees,87194
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries",10 to 19 employees,57953
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries",20 to 49 employees,39533
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries",50 to 99 employees,14533
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries",100 to 199 employees,5988
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries",200 to 499 employees,3053
+2026-06,33-10-1174-01,Ontario,1,"Total, all industries",500 plus employees,1424
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,"Total, with employees",37434
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,1 to 4 employees,31486
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,5 to 9 employees,3474
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,10 to 19 employees,1545
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,20 to 49 employees,732
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,50 to 99 employees,162
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,100 to 199 employees,26
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,200 to 499 employees,8
+2026-06,33-10-1174-01,Ontario,Unclassified,Unclassified,500 plus employees,1
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting","Total, with employees",8401
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting",1 to 4 employees,4938
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting",5 to 9 employees,1726
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting",10 to 19 employees,871
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting",20 to 49 employees,560
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting",50 to 99 employees,185
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting",100 to 199 employees,79
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting",200 to 499 employees,37
+2026-06,33-10-1174-01,Ontario,11,"Agriculture, forestry, fishing and hunting",500 plus employees,5
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction","Total, with employees",744
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction",1 to 4 employees,256
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction",5 to 9 employees,189
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction",10 to 19 employees,114
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction",20 to 49 employees,84
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction",50 to 99 employees,39
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction",100 to 199 employees,21
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction",200 to 499 employees,22
+2026-06,33-10-1174-01,Ontario,21,"Mining, quarrying, and oil and gas extraction",500 plus employees,19
+2026-06,33-10-1174-01,Ontario,22,Utilities,"Total, with employees",509
+2026-06,33-10-1174-01,Ontario,22,Utilities,1 to 4 employees,211
+2026-06,33-10-1174-01,Ontario,22,Utilities,5 to 9 employees,68
+2026-06,33-10-1174-01,Ontario,22,Utilities,10 to 19 employees,78
+2026-06,33-10-1174-01,Ontario,22,Utilities,20 to 49 employees,63
+2026-06,33-10-1174-01,Ontario,22,Utilities,50 to 99 employees,44
+2026-06,33-10-1174-01,Ontario,22,Utilities,100 to 199 employees,18
+2026-06,33-10-1174-01,Ontario,22,Utilities,200 to 499 employees,17
+2026-06,33-10-1174-01,Ontario,22,Utilities,500 plus employees,10
+2026-06,33-10-1174-01,Ontario,23,Construction,"Total, with employees",53606
+2026-06,33-10-1174-01,Ontario,23,Construction,1 to 4 employees,33900
+2026-06,33-10-1174-01,Ontario,23,Construction,5 to 9 employees,9805
+2026-06,33-10-1174-01,Ontario,23,Construction,10 to 19 employees,5163
+2026-06,33-10-1174-01,Ontario,23,Construction,20 to 49 employees,3106
+2026-06,33-10-1174-01,Ontario,23,Construction,50 to 99 employees,1057
+2026-06,33-10-1174-01,Ontario,23,Construction,100 to 199 employees,385
+2026-06,33-10-1174-01,Ontario,23,Construction,200 to 499 employees,150
+2026-06,33-10-1174-01,Ontario,23,Construction,500 plus employees,40
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,"Total, with employees",20393
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,1 to 4 employees,7095
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,5 to 9 employees,4185
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,10 to 19 employees,3242
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,20 to 49 employees,2941
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,50 to 99 employees,1500
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,100 to 199 employees,796
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,200 to 499 employees,483
+2026-06,33-10-1174-01,Ontario,31-33,Manufacturing,500 plus employees,151
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,"Total, with employees",19965
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,1 to 4 employees,8184
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,5 to 9 employees,4411
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,10 to 19 employees,3392
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,20 to 49 employees,2569
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,50 to 99 employees,875
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,100 to 199 employees,319
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,200 to 499 employees,157
+2026-06,33-10-1174-01,Ontario,41,Wholesale trade,500 plus employees,58
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,"Total, with employees",52404
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,1 to 4 employees,20583
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,5 to 9 employees,13469
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,10 to 19 employees,9521
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,20 to 49 employees,5315
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,50 to 99 employees,2368
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,100 to 199 employees,802
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,200 to 499 employees,313
+2026-06,33-10-1174-01,Ontario,44-45,Retail trade,500 plus employees,33
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,"Total, with employees",33069
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,1 to 4 employees,27190
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,5 to 9 employees,2050
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,10 to 19 employees,1467
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,20 to 49 employees,1233
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,50 to 99 employees,563
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,100 to 199 employees,347
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,200 to 499 employees,131
+2026-06,33-10-1174-01,Ontario,48-49,Transportation and warehousing,500 plus employees,88
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,"Total, with employees",7786
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,1 to 4 employees,4230
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,5 to 9 employees,1461
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,10 to 19 employees,843
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,20 to 49 employees,681
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,50 to 99 employees,293
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,100 to 199 employees,148
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,200 to 499 employees,93
+2026-06,33-10-1174-01,Ontario,51,Information and cultural industries,500 plus employees,37
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,"Total, with employees",16890
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,1 to 4 employees,8594
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,5 to 9 employees,2605
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,10 to 19 employees,2094
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,20 to 49 employees,2317
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,50 to 99 employees,879
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,100 to 199 employees,189
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,200 to 499 employees,140
+2026-06,33-10-1174-01,Ontario,52,Finance and insurance,500 plus employees,72
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,"Total, with employees",23660
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,1 to 4 employees,18524
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,5 to 9 employees,2635
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,10 to 19 employees,1361
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,20 to 49 employees,771
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,50 to 99 employees,224
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,100 to 199 employees,88
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,200 to 499 employees,41
+2026-06,33-10-1174-01,Ontario,53,Real estate and rental and leasing,500 plus employees,16
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services","Total, with employees",70068
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services",1 to 4 employees,53521
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services",5 to 9 employees,7127
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services",10 to 19 employees,4570
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services",20 to 49 employees,2950
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services",50 to 99 employees,1077
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services",100 to 199 employees,486
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services",200 to 499 employees,233
+2026-06,33-10-1174-01,Ontario,54,"Professional, scientific and technical services",500 plus employees,104
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,"Total, with employees",2325
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,1 to 4 employees,766
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,5 to 9 employees,275
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,10 to 19 employees,234
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,20 to 49 employees,329
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,50 to 99 employees,257
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,100 to 199 employees,187
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,200 to 499 employees,133
+2026-06,33-10-1174-01,Ontario,55,Management of companies and enterprises,500 plus employees,144
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services","Total, with employees",21361
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services",1 to 4 employees,11053
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services",5 to 9 employees,4326
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services",10 to 19 employees,2598
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services",20 to 49 employees,1780
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services",50 to 99 employees,816
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services",100 to 199 employees,426
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services",200 to 499 employees,242
+2026-06,33-10-1174-01,Ontario,56,"Administrative and support, waste management and remediation services",500 plus employees,120
+2026-06,33-10-1174-01,Ontario,61,Educational services,"Total, with employees",6373
+2026-06,33-10-1174-01,Ontario,61,Educational services,1 to 4 employees,2690
+2026-06,33-10-1174-01,Ontario,61,Educational services,5 to 9 employees,1264
+2026-06,33-10-1174-01,Ontario,61,Educational services,10 to 19 employees,1045
+2026-06,33-10-1174-01,Ontario,61,Educational services,20 to 49 employees,783
+2026-06,33-10-1174-01,Ontario,61,Educational services,50 to 99 employees,305
+2026-06,33-10-1174-01,Ontario,61,Educational services,100 to 199 employees,96
+2026-06,33-10-1174-01,Ontario,61,Educational services,200 to 499 employees,66
+2026-06,33-10-1174-01,Ontario,61,Educational services,500 plus employees,124
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,"Total, with employees",55649
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,1 to 4 employees,32418
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,5 to 9 employees,9097
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,10 to 19 employees,7602
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,20 to 49 employees,4070
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,50 to 99 employees,1196
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,100 to 199 employees,699
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,200 to 499 employees,381
+2026-06,33-10-1174-01,Ontario,62,Health care and social assistance,500 plus employees,186
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation","Total, with employees",6722
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation",1 to 4 employees,2889
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation",5 to 9 employees,1186
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation",10 to 19 employees,935
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation",20 to 49 employees,1074
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation",50 to 99 employees,387
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation",100 to 199 employees,160
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation",200 to 499 employees,65
+2026-06,33-10-1174-01,Ontario,71,"Arts, entertainment and recreation",500 plus employees,26
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,"Total, with employees",32892
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,1 to 4 employees,8247
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,5 to 9 employees,9061
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,10 to 19 employees,7177
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,20 to 49 employees,6268
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,50 to 99 employees,1663
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,100 to 199 employees,360
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,200 to 499 employees,90
+2026-06,33-10-1174-01,Ontario,72,Accommodation and food services,500 plus employees,26
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),"Total, with employees",39503
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),1 to 4 employees,24516
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),5 to 9 employees,8623
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),10 to 19 employees,3959
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),20 to 49 employees,1698
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),50 to 99 employees,447
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),100 to 199 employees,174
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),200 to 499 employees,71
+2026-06,33-10-1174-01,Ontario,81,Other services (except public administration),500 plus employees,15
+2026-06,33-10-1174-01,Ontario,91,Public administration,"Total, with employees",1458
+2026-06,33-10-1174-01,Ontario,91,Public administration,1 to 4 employees,243
+2026-06,33-10-1174-01,Ontario,91,Public administration,5 to 9 employees,157
+2026-06,33-10-1174-01,Ontario,91,Public administration,10 to 19 employees,142
+2026-06,33-10-1174-01,Ontario,91,Public administration,20 to 49 employees,209
+2026-06,33-10-1174-01,Ontario,91,Public administration,50 to 99 employees,196
+2026-06,33-10-1174-01,Ontario,91,Public administration,100 to 199 employees,182
+2026-06,33-10-1174-01,Ontario,91,Public administration,200 to 499 employees,180
+2026-06,33-10-1174-01,Ontario,91,Public administration,500 plus employees,149
