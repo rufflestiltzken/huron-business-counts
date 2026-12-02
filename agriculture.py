@@ -17,10 +17,10 @@ DATA = Path(__file__).parent / "data" / "agriculture"
 COUNTY = "Huron County"
 ONT = "Ontario"
 WEST = "Western Ontario Region"
-ACCENT = "#2a6f97"
-MUTED = "#a9c4d6"
+ACCENT = "#00467f"  # Huron County website navy
+MUTED = "#a6bdd3"
 BENCH = "#b0b0b0"
-THIRD = "#e0a458"
+THIRD = "#deb407"  # Huron County website gold
 
 # Farm type groups (NAICS farm types, Census of Agriculture). They add up to the total farm count.
 FARM_TYPES = {
@@ -347,47 +347,72 @@ with f2:
         width="stretch",
     )
 
-st.markdown("**Income depends heavily on farm size**")
-inc_geo = place if place in noi_2021["geography"].values else COUNTY
-inc = noi_2021[(noi_2021["geography"].isin([inc_geo, ONT])) & (noi_2021["gross_receipts_class"] != "All farms")].copy()
-classes = noi_2021["gross_receipts_class"].drop_duplicates().tolist()[1:]
-inc = inc.rename(columns={"geography": "Place", "gross_receipts_class": "Gross farm receipts"})
-st.caption(
-    f"Average net operating income per farm by size of gross farm receipts, 2020, {inc_geo} and Ontario. Farms with "
-    "receipts under about $50,000 lose money on operations on average. Township figures for small classes can rest "
-    "on a handful of farms; where Statistics Canada withheld expenses the income shown equals receipts."
-)
-st.altair_chart(
-    alt.Chart(inc).mark_bar(cornerRadiusEnd=2).encode(
-        y=alt.Y("Gross farm receipts:N", sort=classes, title=None),
-        yOffset=alt.YOffset("Place:N", sort=[inc_geo, ONT]),
-        x=alt.X("avg_net_operating_income_per_farm:Q", title="Average net operating income per farm",
-                axis=alt.Axis(format="$,.0f")),
-        color=alt.Color("Place:N", scale=alt.Scale(domain=[inc_geo, ONT], range=[ACCENT, BENCH]),
-                        legend=alt.Legend(title=None, orient="top")),
-        tooltip=["Place", "Gross farm receipts", alt.Tooltip("farms_reporting:Q", title="Farms", format=","),
-                 alt.Tooltip("avg_net_operating_income_per_farm:Q", format="$,.0f", title="Net operating income")],
-    ).properties(height=360),
-    width="stretch",
-)
+def finances(geo, year=2021):
+    """Sales, costs and income for one place (OMAFA net operating income file; farm area from the census)."""
+    acres = val("Total farm area", "Acres", geo, year)
+    if geo not in noi_all.index or acres is None:
+        return None
+    n, sales, costs = noi_all.loc[geo, ["farms_reporting", "gross_farm_receipts", "operating_expenses"]]
+    noi = sales - costs
+    return {
+        "Sales (gross farm receipts) per farm": sales / n,
+        "Operating costs per farm": costs / n,
+        "Net operating income per farm": noi / n,
+        "Sales per acre of farmland": sales / acres,
+        "Net operating income per acre of farmland": noi / acres,
+        "Cents kept from each $1 of sales": 100 * noi / sales,
+    }
 
-st.markdown("**Townships compared, 2021**")
+
+st.markdown("**Farm sales, costs and income, 2020**")
+fp, fr = finances(place), finances(ref)
+if fp and fr:
+    st.caption(
+        "Net operating income is what's left of farm sales after cash operating costs (feed, seed, fertilizer, "
+        "fuel, wages, rent, interest and so on), before depreciation and taxes. It's the standard Census of "
+        "Agriculture income measure that OMAFA publishes. Per-acre figures divide by all farmland, owned and rented. "
+        "'Cents kept from each $1 of sales' is the operating margin."
+    )
+    rows = [{"Measure": k, place: round(fp[k], 1 if k.startswith("Cents") else 0),
+             ref: round(fr[k], 1 if k.startswith("Cents") else 0), "Difference": 100 * (fp[k] / fr[k] - 1)}
+            for k in fp]
+    fin = pd.DataFrame(rows)
+    st.dataframe(fin, hide_index=True, width="stretch", column_config={
+        place: st.column_config.NumberColumn(format="localized"),
+        ref: st.column_config.NumberColumn(format="localized"),
+        "Difference": st.column_config.NumberColumn(f"{place} vs {ref}", format="%+.0f%%"),
+    })
+    st.caption(
+        f"Dollar amounts, except the last row (cents). Income is for 2020, the year before the 2021 census. "
+        f"{place}'s farms took in {money(fp['Sales per acre of farmland'])} of sales per acre of farmland, "
+        f"against {money(fr['Sales per acre of farmland'])} in {ref}, and kept "
+        f"{fp['Cents kept from each $1 of sales']:.0f} cents of each dollar ({fr['Cents kept from each $1 of sales']:.0f} "
+        f"in {ref})."
+    )
+
+st.markdown("**Townships compared, 2021 census (sales and income for 2020)**")
 tw = value_2021[value_2021["geography"].isin([COUNTY] + townships)].merge(
     noi_all[["avg_net_operating_income_per_farm"]], left_on="geography", right_index=True, how="left"
 )
+tw = tw.merge(noi_all[["gross_farm_receipts", "noi_per_dollar_receipts"]], left_on="geography", right_index=True,
+              how="left")
+tw["sales_per_acre"] = (tw["gross_farm_receipts"] / tw["total_farm_acres"]).round(0)
+tw["cents_kept"] = (100 * tw["noi_per_dollar_receipts"]).round(1)
 tw = tw[["geography", "farms_reporting", "total_farm_acres", "value_per_acre", "share_area_rented",
-         "avg_net_operating_income_per_farm"]]
-tw.columns = ["Place", "Farms", "Farm acres", "Value per acre ($)", "Share of farm area rented",
-              "Net operating income per farm ($)"]
-tw[["Value per acre ($)", "Net operating income per farm ($)"]] = tw[
-    ["Value per acre ($)", "Net operating income per farm ($)"]].round(0)
-tw["Share of farm area rented"] = tw["Share of farm area rented"] * 100
+         "sales_per_acre", "avg_net_operating_income_per_farm", "cents_kept"]]
+tw.columns = ["Place", "Farms", "Farm acres", "Value per acre ($)", "Area rented",
+              "Sales per acre ($)", "Net income per farm ($)", "Cents kept per $1"]
+tw[["Value per acre ($)", "Net income per farm ($)"]] = tw[
+    ["Value per acre ($)", "Net income per farm ($)"]].round(0)
+tw["Area rented"] = tw["Area rented"] * 100
 st.dataframe(tw, hide_index=True, width="stretch", column_config={
     "Farms": st.column_config.NumberColumn(format="localized"),
     "Farm acres": st.column_config.NumberColumn(format="localized"),
     "Value per acre ($)": st.column_config.NumberColumn(format="localized"),
-    "Share of farm area rented": st.column_config.NumberColumn(format="%.1f%%"),
-    "Net operating income per farm ($)": st.column_config.NumberColumn(format="localized"),
+    "Area rented": st.column_config.NumberColumn(format="%.1f%%"),
+    "Net income per farm ($)": st.column_config.NumberColumn(format="localized"),
+    "Sales per acre ($)": st.column_config.NumberColumn(format="localized"),
+    "Cents kept per $1": st.column_config.NumberColumn(format="%.1f"),
 })
 st.caption("Cash rent per acre is published for the county but suppressed for townships.")
 
@@ -412,8 +437,8 @@ with g1:
     )
     st.altair_chart(
         alt.Chart(long).mark_bar().encode(
-            x=alt.X("Locations:Q", title="Business locations", stack="zero"),
-            y=alt.Y("geography:N", sort=muni_order, title=None, axis=alt.Axis(labelOverlap=False, labelLimit=220)),
+            x=alt.X("Locations:Q", title="Business locations", stack="zero", axis=alt.Axis(labelFlush=False)),
+            y=alt.Y("geography:N", sort=muni_order, title=None, axis=alt.Axis(labelOverlap=False, labelLimit=220, labelFlush=False)),
             color=alt.Color("Industry:N", scale=alt.Scale(range=[ACCENT, THIRD]),
                             legend=alt.Legend(title=None, orient="top")),
             opacity=alt.condition("datum.Selected", alt.value(1.0), alt.value(0.35)),
