@@ -29,8 +29,8 @@ SIZE_ORDER = [
 ]
 SIZE_SHORT = {s: s.replace(" employees", "").replace(" plus", "+") for s in SIZE_ORDER}
 LARGE = SIZE_ORDER[4:]  # 50+ employees
-ACCENT = "#2a6f97"
-MUTED = "#a9c4d6"
+ACCENT = "#00467f"
+MUTED = "#a6bdd3"
 BENCH = "#b0b0b0"
 UNCL = "Unclassified"
 

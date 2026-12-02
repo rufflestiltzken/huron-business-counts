@@ -17,10 +17,10 @@ DATA = Path(__file__).parent / "data" / "agriculture"
 COUNTY = "Huron County"
 ONT = "Ontario"
 WEST = "Western Ontario Region"
-ACCENT = "#2a6f97"
-MUTED = "#a9c4d6"
+ACCENT = "#00467f"  # Huron County website navy
+MUTED = "#a6bdd3"
 BENCH = "#b0b0b0"
-THIRD = "#e0a458"
+THIRD = "#deb407"  # Huron County website gold
 
 # Farm type groups (NAICS farm types, Census of Agriculture). They add up to the total farm count.
 FARM_TYPES = {
