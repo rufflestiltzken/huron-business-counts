@@ -1,0 +1,85 @@
+measure,geography,year,value
+value_land_buildings_per_acre,Ontario,1991,2527.014979080821
+value_land_buildings_per_acre,Ontario,1996,2389.6888827567723
+value_land_buildings_per_acre,Ontario,2001,3027.852030859923
+value_land_buildings_per_acre,Ontario,2006,4200.701888008429
+value_land_buildings_per_acre,Ontario,2011,5984.8714438221705
+value_land_buildings_per_acre,Ontario,2016,9579.99246213881
+value_land_buildings_per_acre,Ontario,2021,14325.618428020704
+value_land_buildings_per_acre,Western Ontario Region,1991,3074.463843820903
+value_land_buildings_per_acre,Western Ontario Region,1996,2620.411808278067
+value_land_buildings_per_acre,Western Ontario Region,2001,3577.482451552406
+value_land_buildings_per_acre,Western Ontario Region,2006,5177.246860439449
+value_land_buildings_per_acre,Western Ontario Region,2011,7523.439484347761
+value_land_buildings_per_acre,Western Ontario Region,2016,11752.378559958075
+value_land_buildings_per_acre,Western Ontario Region,2021,17498.266139104784
+value_land_buildings_per_acre,Huron County,1991,1641.3257243245143
+value_land_buildings_per_acre,Huron County,1996,2248.1671889732447
+value_land_buildings_per_acre,Huron County,2001,3585.3086503881423
+value_land_buildings_per_acre,Huron County,2006,4349.693309081963
+value_land_buildings_per_acre,Huron County,2011,6922.838332786619
+value_land_buildings_per_acre,Huron County,2016,11484.812041930363
+value_land_buildings_per_acre,Huron County,2021,16391.077373231044
+rental_rate_per_acre,Ontario,1991,47.47525730729594
+rental_rate_per_acre,Ontario,1996,54.38812700053881
+rental_rate_per_acre,Ontario,2001,58.17417352047104
+rental_rate_per_acre,Ontario,2006,71.69360540425758
+rental_rate_per_acre,Ontario,2011,89.47194256020944
+rental_rate_per_acre,Ontario,2016,148.95733094830092
+rental_rate_per_acre,Ontario,2021,214.89265339948736
+rental_rate_per_acre,Western Ontario Region,1991,41.618853637841035
+rental_rate_per_acre,Western Ontario Region,1996,48.995689655172406
+rental_rate_per_acre,Western Ontario Region,2001,58.51470960162852
+rental_rate_per_acre,Western Ontario Region,2006,74.02767452216423
+rental_rate_per_acre,Western Ontario Region,2011,94.21013852850902
+rental_rate_per_acre,Western Ontario Region,2016,156.10155335820173
+rental_rate_per_acre,Western Ontario Region,2021,207.19172665040483
+rental_rate_per_acre,Huron County,1991,62.81467820443483
+rental_rate_per_acre,Huron County,1996,81.57035198406892
+rental_rate_per_acre,Huron County,2001,107.86627967527804
+rental_rate_per_acre,Huron County,2006,120.92724713889427
+rental_rate_per_acre,Huron County,2011,155.17758626112666
+rental_rate_per_acre,Huron County,2016,251.31936811470612
+rental_rate_per_acre,Huron County,2021,363.0398682370562
+area_rented_acres,Ontario,1991,3459385.0
+area_rented_acres,Ontario,1996,3938314.0
+area_rented_acres,Ontario,2001,3629128.0
+area_rented_acres,Ontario,2006,3767400.0
+area_rented_acres,Ontario,2011,3755724.0
+area_rented_acres,Ontario,2016,3552153.0
+area_rented_acres,Ontario,2021,3298968.0
+area_rented_acres,Western Ontario Region,1991,1112528.0
+area_rented_acres,Western Ontario Region,1996,1293400.0
+area_rented_acres,Western Ontario Region,2001,1213867.0
+area_rented_acres,Western Ontario Region,2006,1266544.0
+area_rented_acres,Western Ontario Region,2011,1285295.0
+area_rented_acres,Western Ontario Region,2016,1237448.0
+area_rented_acres,Western Ontario Region,2021,1168789.0
+area_rented_acres,Huron County,1991,184900.0
+area_rented_acres,Huron County,1996,211913.0
+area_rented_acres,Huron County,2001,182433.0
+area_rented_acres,Huron County,2006,220981.0
+area_rented_acres,Huron County,2011,222551.0
+area_rented_acres,Huron County,2016,219213.0
+area_rented_acres,Huron County,2021,170913.0
+total_farm_acres,Ontario,1991,13470653.0
+total_farm_acres,Ontario,1996,13879565.0
+total_farm_acres,Ontario,2001,13507357.0
+total_farm_acres,Ontario,2006,13310216.0
+total_farm_acres,Ontario,2011,12668236.0
+total_farm_acres,Ontario,2016,12348463.0
+total_farm_acres,Ontario,2021,11766071.0
+total_farm_acres,Western Ontario Region,1991,4021332.0
+total_farm_acres,Western Ontario Region,1996,4193177.0
+total_farm_acres,Western Ontario Region,2001,4060986.0
+total_farm_acres,Western Ontario Region,2006,4022856.0
+total_farm_acres,Western Ontario Region,2011,3882384.0
+total_farm_acres,Western Ontario Region,2016,3793584.0
+total_farm_acres,Western Ontario Region,2021,3716594.0
+total_farm_acres,Huron County,1991,711525.0
+total_farm_acres,Huron County,1996,733924.0
+total_farm_acres,Huron County,2001,719066.0
+total_farm_acres,Huron County,2006,723533.0
+total_farm_acres,Huron County,2011,725546.0
+total_farm_acres,Huron County,2016,735696.0
+total_farm_acres,Huron County,2021,681476.0
