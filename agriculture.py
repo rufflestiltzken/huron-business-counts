@@ -408,7 +408,7 @@ g1, g2 = st.columns([3, 2])
 with g1:
     st.caption(
         f"Business locations in crop production (NAICS 111) and animal production (NAICS 112) by municipality, "
-        f"December 2025 ({incl.lower()}). Goderich is a town with almost no farms."
+        f"December 2025 ({incl.lower()}). Goderich has no farms."
     )
     st.altair_chart(
         alt.Chart(long).mark_bar().encode(
@@ -438,6 +438,12 @@ st.caption(
     "have employees. Locations without employees include many small and hobby operations and holding entities; "
     "counts are not a measure of farm numbers (see census farms above)."
 )
+st.caption(
+    "Source: Statistics Canada, Business Register, Canadian Business Counts, December 2025, as republished by "
+    "OMAFA in *Ontario business, agri-food, and farm data profiles* (Huron). Contains information licensed under "
+    "the Open Government Licence – Ontario. The Business counts page uses Statistics Canada's June 2026 release, "
+    "so its totals differ slightly."
+)
 
 # ---- Data and notes ------------------------------------------------------------------
 with st.expander("Download the data behind this page"):
@@ -459,7 +465,7 @@ with st.expander("About this data"):
 - **Census farms** are operations that produce agricultural products for sale, as counted by Statistics
   Canada's Census of Agriculture (May 2021, 2016, 2011, 2006). Income and receipts are for the year before
   each census.
-- **Places:** the county and its eight rural townships. Goderich has no separate Census of Agriculture row.
+- **Places:** the county and its eight rural townships. Goderich has no farms, so it has no Census of Agriculture row.
 - **Farm type** is the commodity that brings in the most revenue (NAICS farm type), so a farm counts once.
 - **Farmland value** is the farm operator's estimate of the market value of land and buildings. **Cash rent**
   is rent paid divided by acres rented from others.
