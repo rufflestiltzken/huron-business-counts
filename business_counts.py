@@ -183,7 +183,7 @@ with right:
         .mark_bar(cornerRadiusEnd=2)
         .encode(
             x=alt.X("Locations:Q", title="Business locations"),
-            y=alt.Y("Municipality:N", sort="-x", title=None),
+            y=alt.Y("Municipality:N", sort="-x", title=None, axis=alt.Axis(labelFlush=False)),
             color=alt.condition("datum.Selected", alt.value(ACCENT), alt.value(MUTED)),
             tooltip=["Municipality", alt.Tooltip("Locations:Q", format=",")],
         )
